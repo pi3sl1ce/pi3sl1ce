@@ -14,8 +14,8 @@ I’m currently studying Informatics and Computer Engineering, with a focus on u
 - Incident response and security investigations
 - OSINT and reconnaissance techniques
 - Phishing and social engineering awareness
-- AI-generated media and deepfake awareness
-- Reverse engineering of game mods and open components
+- AI in cybersecurity
+- Reverse engineering
 
 ### Approach
 I focus on understanding systems deeply, documenting what I learn, and keeping all work within legal and ethical boundaries.
